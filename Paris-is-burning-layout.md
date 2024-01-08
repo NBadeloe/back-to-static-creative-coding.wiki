@@ -17,8 +17,45 @@ Ik ben begonnen door te schetsen.
 ![WhatsApp Image 2023-11-01 at 1 19 14 PM](https://github.com/NBadeloe/back-to-static-creative-coding/assets/48018083/3a970f75-4185-4e43-8b1e-c172ac95a33f)
 ![WhatsApp Image 2023-11-01 at 1 19 15 PM](https://github.com/NBadeloe/back-to-static-creative-coding/assets/48018083/1dea45b4-0285-40b3-a7c0-8c65e3ede90f)
 
+
 # Bouwen
-Gsap 
+Ik heb gebruik gemaak van sveltekit en gsap om de website te bouwen.
+
+## Gsap
+Het GreenSock Animation Platform (GSAP) is een populaire set van JavaScript tools voor het bouwen van animaties op het web. Hiermee kan je makkelijker animaties maken zolang er javascript toe gepast kan worden op je elementen. 
+
+### Importeren packages
+
+    `import { gsap } from "gsap";`
+    `import { ScrollTrigger } from "../../../node_modules/gsap/ScrollTrigger";`
+    `import { MotionPathPlugin} from "../../../node_modules/gsap/MotionPathPlugin"`
+    `import { onMount } from "svelte";`
+    `gsap.registerPlugin(ScrollTrigger);`
+    `gsap.registerPlugin(MotionPathPlugin); `
+
+### Code
+`onMount(() => {
+    gsap.to(".header-img", {
+
+			xPercent: -40,
+			ease: "none",
+          
+			scrollTrigger: {
+				trigger: ".header-img",
+				start: "top 50%",
+				end: "bottom top",
+				scrub: true,
+                motionPath : {
+                    path : [{ x: 800, y: 200 },
+                            { x: 900, y: 20 },
+                            { x: 1100, y: 100 },]
+                },
+                markers : false
+            }
+ 
+    });
+})`
+
 
 # Intergren
 Tijdens het live zetten van mijn project liep ik tegen een error op. 
@@ -38,9 +75,9 @@ Nadat ik de package had geinstaleerd kon ik eindelijk mijn project live zetten
 ## Lighthouse test
 ![image](https://github.com/NBadeloe/back-to-static-creative-coding/assets/48018083/c9cb255c-ad8e-4b52-a429-44a67f4f9c52)
 
-performance
+### Performance
 ![image_2023-11-01_133741780](https://github.com/NBadeloe/back-to-static-creative-coding/assets/48018083/6e1af4f7-66ea-45fc-a255-b8e880cad49f)
 
-accesibility
+### Accesibility
 ![image](https://github.com/NBadeloe/back-to-static-creative-coding/assets/48018083/50801bde-ef17-4532-a842-c0000a7a10d2)
 
