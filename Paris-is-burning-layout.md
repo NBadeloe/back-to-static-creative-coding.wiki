@@ -34,27 +34,29 @@ Het GreenSock Animation Platform (GSAP) is een populaire set van JavaScript tool
     `gsap.registerPlugin(MotionPathPlugin); `
 
 ### Code
-`onMount(() => {
-    gsap.to(".header-img", {
+`onMount(() => {`
+    `gsap.to(".header-img", {`
 
-			xPercent: -40,
-			ease: "none",
+			`xPercent: -40,`
+			`ease: "none",`
           
-			scrollTrigger: {
-				trigger: ".header-img",
-				start: "top 50%",
-				end: "bottom top",
-				scrub: true,
-                motionPath : {
-                    path : [{ x: 800, y: 200 },
-                            { x: 900, y: 20 },
-                            { x: 1100, y: 100 },]
-                },
-                markers : false
-            }
+			`scrollTrigger: {`
+				`trigger: ".header-img",`
+				`start: "top 50%",`
+				`end: "bottom top",`
+				`scrub: true,`
+                `motionPath : {`
+                    `path : [{ x: 800, y: 200 },`
+                            `{ x: 900, y: 20 },`
+                            `{ x: 1100, y: 100 },]`
+                `},`
+                `markers : false`
+            `}`
  
-    });
-})`
+    `});`
+`})`
+***
+
 
 
 # Intergren
@@ -80,4 +82,6 @@ Nadat ik de package had geinstaleerd kon ik eindelijk mijn project live zetten
 
 ### Accesibility
 ![image](https://github.com/NBadeloe/back-to-static-creative-coding/assets/48018083/50801bde-ef17-4532-a842-c0000a7a10d2)
+
+
 
