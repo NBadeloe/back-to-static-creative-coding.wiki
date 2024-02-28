@@ -1,8 +1,4 @@
-# Analyseren
 
-
-# Ontwerpen
-# Bouwen
 # Integreren
 Tijdens het live zetten van mijn project liep ik tegen een error op. 
 ![image](https://github.com/NBadeloe/back-to-static-creative-coding/assets/48018083/42c7cb81-4a67-4c9d-b36c-31a5636566e3)
