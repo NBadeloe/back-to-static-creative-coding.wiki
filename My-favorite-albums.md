@@ -14,3 +14,5 @@ Nadat ik de package had geinstaleerd kon ik eindelijk mijn project live zetten
 ![image](https://github.com/NBadeloe/back-to-static-creative-coding/assets/48018083/6f7ddeec-e01d-482f-b43c-12b19984e8f2)
 
 # Testen
+![image](https://github.com/NBadeloe/back-to-static-creative-coding/assets/48018083/4d87e386-a470-4116-aed1-da952c7a3391)
+
